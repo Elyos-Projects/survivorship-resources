@@ -1,0 +1,37 @@
+{
+  "id": "survivorship-resources-policy-001",
+  "title": "Editorial & safety policy spec (cancer guardrails, not-medical-advice framing, crisis-line verification protocol, expert-review gate)",
+  "project": "survivorship-resources",
+  "type": "design-spec",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["cancer", "survivorship", "health", "open-data", "safety"],
+  "riskTier": "high",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "survivorship-resources is an open, verified, region-aware directory of cancer survivorship/late-effects resources plus plain-language educational content for survivors and caregivers. Cancer survivors face late and long-term effects and a fragmented, often region-specific and out-of-date landscape of services and helplines; misdirection (a stale crisis number, a closed program, a for-profit clinic shown as neutral, or an out-of-region resource) is actively harmful. The project's value is verification, provenance, region-awareness, and currency over information that already exists. Binding cancer guardrails apply: open-access/aggregate/de-identified sources ONLY (controlled-access and identifiable patient data are out of scope); per-source license verification before use; provenance on every assertion; no medical advice (education only, 'not medical advice - consult your care team'); patient-facing content is riskTier high and cannot publish without oncologist + patient-advocate sign-off; crisis/helpline info must be live-verified and region-correct. This is the cold-start task that writes that safety contract before any content is built. No partner or credentialed reviewers are yet secured.",
+  "objective": "Write the authoritative editorial & safety policy specification that all later schema, content, and tooling must implement and be tested against: the binding cancer guardrails as release gates, the education-only / 'not medical advice' framing, the refused-content set, the crisis/helpline live-verification protocol (second check + region match + withhold-on-stale), the per-source license-verification requirement, the provenance-on-every-assertion rule, and the HIGH-tier oncologist + patient-advocate sign-off gate (with expert veto on 'safe to publish').",
+  "acceptanceCriteria": [
+    "States the binding cancer guardrails as release gates: open-access/aggregate/de-identified sources ONLY (controlled-access/identifiable patient data out of scope; SEER/GLOBOCAN aggregate context only); per-source license verification recorded before use; provenance on every assertion and directory entry",
+    "Mandates the persistent 'general education, not medical advice - consult your care team' frame on all patient-facing surfaces and an education-only scope (no individualized advice, triage, treatment, or screening recommendations)",
+    "Enumerates the refused-content set in testable terms: individualized medical advice; for-profit promotion/ranking/referral; unverified crisis numbers; copyrighted-text reuse; controlled/identifiable data; region-misdirection",
+    "Specifies the crisis/helpline verification protocol: live-verify against the operator's official source, a mandatory second check, region and hours capture, a short re-verification cadence, and withhold-on-stale at runtime; an unverifiable line is not listed",
+    "Defines the HIGH-tier expert-review gate: no patient-facing educational content publishes without recorded, version-scoped oncologist + patient-advocate sign-off, with an expert veto on 'safe to publish'",
+    "Defines region-awareness as a safety property (every entry tagged region/regionServed; crisis results region-matched; zero region-mismatch target) and the for-profit flag / no-preferential-ranking rule",
+    "Reviewed and signed off by a credentialed oncologist/survivorship clinician and a patient advocate (recorded in the reviewers ledger)"
+  ],
+  "resources": [
+    "planning/projects/survivorship-resources/PLAN.md",
+    "CLAUDE.md",
+    "docs/good-deed-definition.md",
+    "planning/ROADMAP.md",
+    "packages/schema/src/schemas.ts",
+    "planning/projects/public-official-guide/PLAN.md"
+  ],
+  "output": "A reviewed editorial & safety policy-specification document (the project's safety contract) defining the binding cancer guardrails, education-only/not-medical-advice framing, refused-content set, crisis/helpline verification protocol, per-source license-verification and provenance rules, region-awareness as a safety property, and the oncologist + patient-advocate sign-off gate - the contract that survivorship-resources-schema-003 (entry schema), survivorship-resources-sourcing-004 (source-vetting framework), survivorship-resources-verify-007 (verification pipeline), and survivorship-resources-crisis-008 (crisis-line verification) implement and verify.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}
