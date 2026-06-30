@@ -1,0 +1,35 @@
+{
+  "id": "survivorship-resources-handoff-017",
+  "title": "Partner distributes to survivors; at least one survivor uses it to reach a resource (recorded)",
+  "project": "survivorship-resources",
+  "type": "maintenance",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["cancer", "survivorship", "health"],
+  "riskTier": "high",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "This is the closed-loop task that defines 'shipped' for survivorship-resources: the project is not done on merge — it is done when a real partner distributes the directory to a real survivor audience and at least one survivor demonstrably uses it to find or contact a resource. All guardrails must be in force: 'not medical advice' upheld, helplines current and region-matched, for-profit entries flagged. The outcome must be attested by the partner. Depends on the secured partner and completed audit (task 016).",
+  "objective": "Confirm and record that the secured partner distributes the survivorship-resources directory to a real survivor audience, and that at least one survivor uses it to find or contact a resource — with all safety guardrails in force throughout. This closes the loop on the project's Definition of Shipped.",
+  "acceptanceCriteria": [
+    "The partner distributes the directory to a real survivor audience; partner-attested distribution log is recorded",
+    "At least one survivor demonstrably uses the directory to find or contact a resource; recorded with partner confirmation",
+    "All guardrails are in force during distribution: 'not medical advice' frame present on all patient-facing surfaces; helplines are current and region-matched; for-profit entries are flagged; stale entries are withheld for crisis/HIGH-tier content",
+    "Expert sign-off on all educational content is current (not expired) at time of distribution",
+    "License-verified sources and recorded provenance are in force",
+    "The outcome is documented in the project outcome log, including the partner, distribution method, the attested survivor use, and the date",
+    "Reviewed and signed off by the steward and at least one expert (oncologist or patient advocate)"
+  ],
+  "resources": [
+    "PLAN.md",
+    "TASKS.md",
+    "CLAUDE.md",
+    "tasks/survivorship-resources-partner-016.json"
+  ],
+  "output": "A project outcome document recording partner-attested distribution of the directory to a real survivor audience and at least one confirmed survivor use of the directory to reach a resource, with confirmation that all safety guardrails (not-medical-advice framing, live-verified helplines, region-correctness, expert sign-off) were in force — completing the project's Definition of Shipped.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

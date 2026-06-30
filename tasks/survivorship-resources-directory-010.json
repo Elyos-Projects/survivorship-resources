@@ -1,0 +1,37 @@
+{
+  "id": "survivorship-resources-directory-010",
+  "title": "Pilot region verified directory entries (orgs/programs/clinics/peer-support/financial-aid), provenance + region + cost/forProfit",
+  "project": "survivorship-resources",
+  "type": "data",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["cancer", "survivorship", "health", "open-data"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "dataset",
+  "tokenEstimate": "large",
+  "status": "open",
+  "context": "The verified factual directory is the core deliverable of M2 and the safe, useful artifact the project produces even before expert reviewers are secured for M3 educational content. Each entry is a resource — survivorship clinic, follow-up program, peer-support group, financial-aid program, fertility/endocrine service, mental-health support — verified against the operator's official source, tagged with region, cost, for-profit flag, and full provenance. Educational interpretation of late effects is explicitly out of scope for this task (that is M3); this task is facts only. Depends on source vetting (task 006), the verification pipeline (task 007), and the region taxonomy (task 009).",
+  "objective": "Author the pilot region's verified directory dataset — organizations, survivorship programs, clinics, peer-support groups, financial-aid programs — each validated against the entry schema, carrying at least one source, region/regionServed, cost, forProfit flag, lastVerified, validUntil, and verificationMethod. Achieve zero broken links, zero region mismatches, and zero unflagged for-profit entries at publish. No educational interpretation — directory facts only.",
+  "acceptanceCriteria": [
+    "Every entry validates against the directory entry schema (task 003) and carries at least one source record, region/regionServed, cost, forProfit flag, isCrisisLine, lastVerified, validUntil, and verificationMethod",
+    "Zero broken links at publish; zero region mismatches (every entry's regionServed correctly describes the region(s) it serves); for-profit entries are flagged and not preferentially ordered",
+    "No copyrighted source text is copied; entries use cite-and-link for copyrighted content and reuse-with-attribution only where the license permits (per source register task 006)",
+    "Entries cover the pilot topic set defined in task 002 and include the relevant resource types (organizations, survivorship programs, clinics, peer-support, financial-aid) at appropriate audience granularity (pediatric/AYA/adult/caregiver as applicable)",
+    "No educational interpretation of late effects — entries state verified facts (name, region, contact, cost, eligibility, topic tags) only",
+    "License and provenance review passed (all sources in the Source register and cleared)",
+    "Reviewed and signed off by the maintainer and at least one expert (oncologist or patient advocate) once secured"
+  ],
+  "resources": [
+    "PLAN.md",
+    "TASKS.md",
+    "CLAUDE.md",
+    "tasks/survivorship-resources-sources-006.json",
+    "tasks/survivorship-resources-verify-007.json",
+    "tasks/survivorship-resources-region-009.json"
+  ],
+  "output": "A version-controlled directory dataset of verified pilot-region survivorship/late-effects resource entries, each schema-valid with full provenance, region tags, cost/forProfit flags, and verification dates — zero broken links, zero region mismatches, zero unverified crisis lines, zero unflagged for-profit entries at publish.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

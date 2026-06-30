@@ -1,0 +1,37 @@
+{
+  "id": "survivorship-resources-verify-007",
+  "title": "Verification pipeline: provenance-coverage, link-checker, region-scoping, for-profit-flag checks + staleness fail-safe",
+  "project": "survivorship-resources",
+  "type": "code",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["cancer", "survivorship", "health", "open-data", "tooling"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "pr",
+  "tokenEstimate": "large",
+  "status": "open",
+  "context": "The verification pipeline is the automated enforcement layer for the project's core safety properties: provenance on every assertion, no broken links, no region mismatches, no unflagged for-profit entries, and a runtime staleness fail-safe. Without these automated checks in CI, dataset quality degrades silently over time — the project's distinguishing value (currency, region-accuracy, provenance) erodes. The pipeline runs against the directory entry schema (task 003) and must handle the stricter crisis/helpline cadence. It is the prerequisite for all data milestone tasks (M2+). Depends on the repo skeleton (task 005) and the entry schema (task 003).",
+  "objective": "Implement the automated verification pipeline — provenance-coverage test, link-checker, region-scoping validator, for-profit-flag coverage check, and staleness fail-safe — wired into CI so that any entry violating these rules blocks merge. The staleness fail-safe must auto-flag (or, for crisis/HIGH-tier content, withhold) entries past their validUntil, asserting no entry serves as current past its window.",
+  "acceptanceCriteria": [
+    "Provenance-coverage test fails CI if any directory entry lacks at least one source record",
+    "Link-checker flags dead/broken links; zero broken links is enforced at publish and entries with broken links are flagged for re-verification",
+    "Region-scoping test fails CI if a resource is presented as available to a region outside its regionServed",
+    "For-profit-flag coverage check enforces that every entry has the forProfit field set",
+    "Staleness fail-safe: entries past their validUntil are auto-flagged; crisis-line and HIGH-tier entries past validUntil are withheld (not just flagged) until re-verified; a staleness test asserts no entry serves as current past its window",
+    "All checks pass on valid fixture entries and fail on fixtures that violate the relevant rule (test coverage for each check)",
+    "Pipeline runs in CI on pull requests; failures block merge",
+    "PR reviewed and merged by the maintainer"
+  ],
+  "resources": [
+    "PLAN.md",
+    "TASKS.md",
+    "CLAUDE.md",
+    "tasks/survivorship-resources-schema-003.json",
+    "tasks/survivorship-resources-repo-005.json"
+  ],
+  "output": "A merged PR containing the verification pipeline (provenance-coverage, link-checker, region-scoping, for-profit-flag, staleness fail-safe) wired into CI, with test fixtures demonstrating pass/fail on each check and a staleness test asserting the withhold-on-stale behavior for crisis/HIGH-tier entries.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "MIT"
+}

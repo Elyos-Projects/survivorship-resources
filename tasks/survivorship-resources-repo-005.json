@@ -1,0 +1,34 @@
+{
+  "id": "survivorship-resources-repo-005",
+  "title": "Monorepo + pnpm + TS/ESM + CI (build/test/lint) skeleton",
+  "project": "survivorship-resources",
+  "type": "code",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["cancer", "survivorship", "tooling", "open-data"],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "pr",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "survivorship-resources needs a working monorepo skeleton before any code-based tasks (schema validation, verification pipeline, static site) can be built. The project uses the Elyos engineering convention: TypeScript, ESM, pnpm workspaces, with pnpm build, pnpm test, and pnpm lint all passing. The skeleton should scaffold the core package layout and CI pipeline so contributors have a working baseline from day one. No domain content is included in this task — it is pure infrastructure.",
+  "objective": "Bootstrap the survivorship-resources monorepo with pnpm workspaces, TypeScript ESM configuration, and a CI pipeline (build/test/lint) that passes on the empty skeleton, so that code-based milestone tasks (schema 003, verification pipeline 007, crisis-line verification 008, site 014, eval 015, import adapter 023) can be built on a stable, consistent foundation.",
+  "acceptanceCriteria": [
+    "pnpm install, pnpm build, pnpm test, and pnpm lint all pass on the skeleton with no errors",
+    "TypeScript ESM configuration is consistent with the Elyos convention (packages/schema pattern)",
+    "CI pipeline (GitHub Actions or equivalent) runs build, test, and lint on pull requests; a green CI run is demonstrated on the skeleton",
+    "Package layout accommodates the planned code artifacts: entry schema/validation, verification pipeline, static site generation, and import adapter",
+    "No domain health content, credentials, secrets, or API keys are included in the skeleton",
+    "PR reviewed and merged by the maintainer"
+  ],
+  "resources": [
+    "PLAN.md",
+    "TASKS.md",
+    "CLAUDE.md",
+    "packages/schema/src/schemas.ts"
+  ],
+  "output": "A merged PR containing the pnpm-workspace monorepo skeleton with TypeScript ESM configuration and a green CI pipeline (build/test/lint), ready for code-based milestone tasks to build on.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "MIT"
+}

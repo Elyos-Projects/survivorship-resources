@@ -1,0 +1,34 @@
+{
+  "id": "survivorship-resources-schema-003",
+  "title": "Directory entry schema + Ajv validation in CI (region, provenance, cost/forProfit, crisis flag, lastVerified/validUntil required)",
+  "project": "survivorship-resources",
+  "type": "code",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["cancer", "survivorship", "health", "open-data", "tooling"],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "pr",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "survivorship-resources needs a machine-enforceable directory entry schema so that every resource listing — organizations, survivorship clinics, helplines, peer-support groups, financial-aid programs — is guaranteed to carry the fields that make it safe and trustworthy: a region tag, at least one provenance source, cost and for-profit flags, crisis-line indicator, and verification dates. Without schema enforcement in CI, region mismatches, missing provenance, and unverified crisis lines can silently slip into the dataset. The schema pattern follows the Elyos convention (JSON Schema + Ajv), consistent with packages/schema, and is the prerequisite that the verification pipeline (task 007) and all directory data tasks build on.",
+  "objective": "Define and implement the JSON Schema for a directory entry, wire Ajv validation into CI so that a missing region or source is a build failure, and enumerate the late-effect topic and audience enums. The schema must require all safety-critical fields (region, provenance, cost, forProfit, isCrisisLine, lastVerified, validUntil, verificationMethod) and block merge on any entry that omits them.",
+  "acceptanceCriteria": [
+    "Schema requires region/regionServed, at least one source record (each with retrievalDate and licenseStatus), cost, forProfit, isCrisisLine, lastVerified, validUntil, and verificationMethod on every directory entry",
+    "Ajv validation runs in CI; a directory entry missing region or provenance (source) causes the build to fail",
+    "Schema includes the late-effect topic enum (cardiotoxicity, pulmonary, endocrine/fertility, second cancers, cognitive/chemo-brain, peripheral neuropathy, bone health, psychosocial/mental health, financial toxicity, survivorship care plans, surveillance/follow-up, healthy-living) and audience enum (pediatric, AYA, adult, caregiver)",
+    "Schema is consistent with the Elyos packages/schema pattern (JSON Schema draft-07, Ajv) and is reusable by the verification pipeline (task 007)",
+    "CI passes on valid fixture entries and fails on entries missing required safety fields; test fixtures cover the required-field edge cases",
+    "PR reviewed and merged by the maintainer"
+  ],
+  "resources": [
+    "PLAN.md",
+    "TASKS.md",
+    "CLAUDE.md",
+    "packages/schema/src/schemas.ts"
+  ],
+  "output": "A merged PR containing the directory entry JSON Schema definition, Ajv validation integrated into CI, late-effect topic and audience enums, and test fixtures that demonstrate pass/fail on required safety fields (region, provenance, crisis flag, verification dates).",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "MIT"
+}

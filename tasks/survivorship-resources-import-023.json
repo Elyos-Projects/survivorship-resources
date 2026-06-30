@@ -1,0 +1,34 @@
+{
+  "id": "survivorship-resources-import-023",
+  "title": "Partner import adapter for the open dataset (CC-BY/CC0)",
+  "project": "survivorship-resources",
+  "type": "code",
+  "lane": "donated",
+  "priority": "low",
+  "domain": ["cancer", "survivorship", "health", "open-data", "tooling"],
+  "riskTier": "low",
+  "urgent": false,
+  "deliverable": "pr",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "The pivot fallback in the build-vs-mothball/pivot decision rule (PLAN executive summary) involves handing the verified open dataset and schema to an existing cancer-information charity as a reference or import deed. A partner import adapter lowers the barrier for any partner or downstream charity to consume the CC-BY (or CC0) open dataset in their own system, regardless of whether the full directory site is adopted. It also makes the dataset more useful as a standalone open resource. The adapter has no health claims and carries no patient-facing content risk — pure tooling.",
+  "objective": "Implement a partner import adapter that reads the survivorship-resources open dataset (CC-BY/CC0) and transforms it into a format suitable for import by partner organizations (e.g. a cancer-information charity or public-health information service), preserving attribution, provenance, and region/cost/forProfit metadata.",
+  "acceptanceCriteria": [
+    "Adapter reads the versioned open dataset and produces a well-documented, standard output format (e.g. JSON-LD, CSV, or partner-specified schema) suitable for import by downstream organizations",
+    "Attribution and CC-BY/CC0 license terms are preserved in the output; the adapter does not strip provenance or source metadata",
+    "Region, cost, forProfit, isCrisisLine, lastVerified, and validUntil fields are included in the output to allow downstream consumers to enforce their own recency checks",
+    "Adapter is documented with usage instructions and an example import run",
+    "No health claims, patient-facing content, or medical advice in the adapter itself",
+    "PR reviewed and merged by the maintainer"
+  ],
+  "resources": [
+    "PLAN.md",
+    "TASKS.md",
+    "CLAUDE.md",
+    "tasks/survivorship-resources-schema-003.json"
+  ],
+  "output": "A merged PR containing the partner import adapter for the survivorship-resources open dataset, with documentation and an example import run, preserving attribution, provenance, and safety-relevant metadata (region, cost, forProfit, crisis flag, verification dates) in the output.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "MIT"
+}

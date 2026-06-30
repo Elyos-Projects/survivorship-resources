@@ -1,0 +1,31 @@
+{
+  "id": "survivorship-resources-scope-002",
+  "title": "Pilot region + late-effect topic scope selection (scored criteria) — gates M2–M6",
+  "project": "survivorship-resources",
+  "type": "research",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["cancer", "survivorship", "health", "open-data"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "survivorship-resources is an open, verified, region-aware directory of cancer survivorship/late-effects resources plus plain-language educational content. Before any content or directory entries can be authored, the project must commit to a specific pilot region and starter late-effect topic set that determine: which authoritative sources are in scope (and whether their reuse terms are clearable), what the corpus looks like, what reviewer profile is needed (oncologist + advocate with expertise in that region/language), and which partner candidates to prioritize. This decision gates M2 (verified directory), M3 (patient-facing educational content), M4 (publish), and M5 (partner adoption). No partner, credentialed reviewers, or pilot region is yet secured.",
+  "objective": "Evaluate and score candidate pilot regions against explicit criteria, then select (or shortlist with a fixed 2026-08-31 decision deadline) the pilot region and starter late-effect topic set that will define the M2–M6 source corpus, reuse legality, and reviewer profile. Record the decision and rationale so M2+ work builds against a real corpus.",
+  "acceptanceCriteria": [
+    "Scores each candidate region against all four explicit criteria: (1) authoritative survivorship sources open/citable with clear reuse terms; (2) clear survivor population and partner candidate exists; (3) available credentialed oncologist + patient advocate reviewers for the region/language; (4) tractable starter topic set (e.g. cardiotoxicity, fertility/endocrine, psychosocial, financial toxicity)",
+    "Records the decision — or a shortlist with the fixed 2026-08-31 decision deadline and an owner — with full rationale; the chosen region/topics become the stated dependency for M2–M6",
+    "The chosen topic set is a tractable subset of the late-effect taxonomy (not all topics at once), with justification for the initial selection",
+    "Document is reviewed and signed off by the maintainer and at least one expert (oncologist or patient advocate) once secured"
+  ],
+  "resources": [
+    "PLAN.md",
+    "TASKS.md",
+    "CLAUDE.md"
+  ],
+  "output": "A scope-selection document recording the scored region evaluation, the chosen pilot region and starter late-effect topic set (or shortlist + 2026-08-31 deadline), and the rationale — serving as the fixed dependency anchor for M2–M6 content and tooling work.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

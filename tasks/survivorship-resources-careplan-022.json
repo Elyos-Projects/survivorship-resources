@@ -1,0 +1,37 @@
+{
+  "id": "survivorship-resources-careplan-022",
+  "title": "Generic (non-personalized) survivorship-care-plan question prompts",
+  "project": "survivorship-resources",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "low",
+  "domain": ["cancer", "survivorship", "health", "open-data"],
+  "riskTier": "high",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Many survivors leave primary treatment without a survivorship care plan and do not know what questions to ask their care team. Generic (not personalized) question prompts — organized by late-effect topic — can help survivors prepare for follow-up conversations without crossing into individualized medical advice. This is education only: the prompts orient survivors toward questions for their care team, never substituting for it or ingesting any individual health data. Because this content is patient-facing and health-adjacent, it is riskTier high and requires oncologist + patient-advocate sign-off before publication. The project must never ingest individual health data — no personalization path exists.",
+  "objective": "Write generic, non-personalized survivorship-care-plan question prompts organized by late-effect topic, designed to help survivors prepare for follow-up conversations with their care team. Content is education only, carries the 'not medical advice' frame, never ingests or references individual health data, and requires oncologist + patient-advocate sign-off before publication.",
+  "acceptanceCriteria": [
+    "Question prompts are generic and non-personalized: they help survivors formulate questions for their care team, not provide individualized answers or recommendations",
+    "No individual health data is ingested, referenced, or implied; the architecture has no path to accept survivor health data",
+    "Prompts are organized by late-effect topic and linked to the relevant directory entries and explainers",
+    "Carries the persistent 'This is general education, not medical advice — consult your care team' frame on every surface",
+    "Sourced where applicable (e.g. prompt topics drawn from survivorship guideline topic lists, cited and linked, not copied)",
+    "Education only: no individualized advice, triage, diagnosis, treatment, or screening recommendations",
+    "Reviewed and signed off by an oncologist/survivorship clinician AND a patient advocate before publication; sign-off recorded in the reviewers ledger, version-scoped",
+    "Oncologist and patient-advocate sign-off recorded for 100% of content before publication"
+  ],
+  "resources": [
+    "PLAN.md",
+    "TASKS.md",
+    "CLAUDE.md",
+    "tasks/survivorship-resources-policy-001.json",
+    "tasks/survivorship-resources-content-012.json"
+  ],
+  "output": "A set of generic, non-personalized survivorship-care-plan question prompts organized by late-effect topic, carrying the 'not medical advice' frame, education-only in scope, with no individual health data path, and oncologist + patient-advocate signed off before publication.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}
