@@ -1,0 +1,35 @@
+{
+  "id": "survivorship-resources-region2-019",
+  "title": "Second region content + helpline pack",
+  "project": "survivorship-resources",
+  "type": "data",
+  "lane": "donated",
+  "priority": "low",
+  "domain": ["cancer", "survivorship", "health", "open-data"],
+  "riskTier": "high",
+  "urgent": false,
+  "deliverable": "dataset",
+  "tokenEstimate": "large",
+  "status": "open",
+  "context": "Expanding to a second region follows only after M6 (the first region is stable, maintained, and outcomes-tracked) and only through the expert-gated process defined in task 018. Full source re-vetting, entry re-verification, and expert re-sign-off are required; the crisis-line live-verification protocol must be re-applied to the new region's helplines. No second region ships without re-vetting and expert sign-off — the same bar as the first region, applied from scratch for the new regional corpus.",
+  "objective": "Vet, author, verify, and expert-review the second pilot region's directory entries, helpline/crisis-line entries, and (if appropriate) educational content, applying all M1–M3 controls from scratch for the new region's sources and reviewer profile.",
+  "acceptanceCriteria": [
+    "The second region is selected through the gated process defined in task 018, with scored criteria (open sources, survivor population, available reviewers, tractable topic set)",
+    "Full source re-vetting and Source register entries for the second region's authoritative sources, following the framework from task 004",
+    "All directory entries schema-valid with region, provenance, cost, forProfit, lastVerified, validUntil, and verificationMethod; zero broken links, zero region mismatches",
+    "Helpline/crisis-line entries for the second region are live-verified with mandatory second check, region-matched, and configured for the shortest re-verification cadence with withhold-on-stale active",
+    "Any educational content for the second region carries the 'not medical advice' frame and has recorded oncologist + patient-advocate sign-off before publication",
+    "Oncologist and patient-advocate sign-off recorded for 100% of any patient-facing educational content before publication"
+  ],
+  "resources": [
+    "PLAN.md",
+    "TASKS.md",
+    "CLAUDE.md",
+    "tasks/survivorship-resources-ops-018.json",
+    "tasks/survivorship-resources-sourcing-004.json"
+  ],
+  "output": "A second-region directory dataset (entries + helplines) fully verified with region, provenance, cost/forProfit flags, and withhold-on-stale crisis-line configuration — produced under the gated expansion process defined in task 018 and meeting the same quality bar as the pilot region.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

@@ -1,0 +1,36 @@
+{
+  "id": "survivorship-resources-i18n-020",
+  "title": "Translate vetted content into additional languages",
+  "project": "survivorship-resources",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "low",
+  "domain": ["cancer", "survivorship", "health", "open-data"],
+  "riskTier": "high",
+  "urgent": false,
+  "deliverable": "translation",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Language is a barrier for many cancer survivors. Translating vetted educational content into additional languages extends the directory's reach, but translation of patient-facing oncology content is high-stakes: accuracy in the target language must be verified by a credentialed clinical reviewer and a patient advocate with native proficiency in that language, and the 'not medical advice — consult your care team' frame must be preserved precisely in translation. Only content that has already been oncologist + patient-advocate signed-off in the source language (task 013) is eligible for translation. Per-language clinical and advocate review is required before any translated content is published.",
+  "objective": "Translate signed-off vetted educational content from the source language into one or more additional languages, with per-language clinical review by an oncologist or survivorship clinician and a patient advocate with native proficiency, preserving the 'not medical advice' frame and sourcing attribution precisely in every translated surface.",
+  "acceptanceCriteria": [
+    "Only content that has completed oncologist + patient-advocate sign-off in the source language (task 013) is eligible for translation",
+    "Each translation is reviewed by a credentialed clinical reviewer (oncologist or survivorship clinician) and a patient advocate with native proficiency in the target language before publication",
+    "The 'This is general education, not medical advice — consult your care team' frame is preserved precisely and idiomatically in every translated surface",
+    "Source attributions are preserved and correctly adapted for the target language/region",
+    "No copyrighted text is translated without verifying the source license permits translation and reuse in the target language",
+    "Translated content carries the same education-only scope as the source: no individualized advice, triage, or treatment recommendations",
+    "Oncologist and patient-advocate sign-off (in the target language) is recorded in the reviewers ledger before any translated content is published"
+  ],
+  "resources": [
+    "PLAN.md",
+    "TASKS.md",
+    "CLAUDE.md",
+    "tasks/survivorship-resources-signoff-013.json",
+    "tasks/survivorship-resources-content-012.json"
+  ],
+  "output": "Translated versions of signed-off educational content in one or more additional languages, each with recorded per-language clinical and advocate sign-off, 'not medical advice' frame preserved, and sourcing attribution adapted — ready for publication after reviewer sign-off.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

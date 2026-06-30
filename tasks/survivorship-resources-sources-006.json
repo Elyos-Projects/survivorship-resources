@@ -1,0 +1,36 @@
+{
+  "id": "survivorship-resources-sources-006",
+  "title": "Vet + license-clear first sources; populate Source register (incl. aggregate SEER/GLOBOCAN context terms)",
+  "project": "survivorship-resources",
+  "type": "data",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["cancer", "survivorship", "health", "open-data"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "dataset",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "survivorship-resources requires that every source's license and reuse terms are verified and recorded before any content or directory entries are built from it. This is the first concrete application of the source-vetting framework (task 004): applying the per-source checklist to the candidate authoritative survivorship sources (national cancer institute survivorship content, survivorship guideline bodies, disease charities, oncology-society patient sites, verified helpline operators, and aggregate SEER/GLOBOCAN for context) and populating the Source register with verified entries. Depends on the pilot region + topic scope decision (task 002) to know which regional sources to prioritize, and on the source-vetting framework (task 004) to apply consistently. Sources that do not pass vetting cannot be used downstream.",
+  "objective": "Apply the source-vetting checklist to each candidate authoritative survivorship source for the pilot region and topic set, record each source's open/aggregate/de-identified status, verified reuse terms, and assigned usage mode in the Source register, and include SEER/GLOBOCAN as aggregate-context-only entries with attribution terms recorded. Every source in the register must be cleared before downstream tasks (directory entries 010, educational content 012) can draw on it.",
+  "acceptanceCriteria": [
+    "Each source is confirmed open/aggregate/de-identified; reuse terms are verified and recorded; usage mode is assigned (cite-and-link vs. reuse-with-attribution) following the framework from task 004",
+    "SEER and GLOBOCAN are included only as aggregate-context entries, with attribution terms and usage constraints recorded",
+    "Source register entries include name, citation, URL, retrievalDate, licenseStatus, and usage mode as required by the framework",
+    "A source with unverified reuse terms is not added to the register and cannot be used downstream",
+    "Expert sign-off (oncologist or patient advocate) is recorded before any source in the register is enabled for downstream content — or noted as pending if expert not yet secured",
+    "Dataset is reviewed and signed off by the maintainer and at least one expert (oncologist or patient advocate) once secured"
+  ],
+  "resources": [
+    "PLAN.md",
+    "TASKS.md",
+    "CLAUDE.md",
+    "tasks/survivorship-resources-policy-001.json",
+    "tasks/survivorship-resources-sourcing-004.json",
+    "tasks/survivorship-resources-scope-002.json"
+  ],
+  "output": "A populated Source register dataset (JSON or YAML, version-controlled) containing license-cleared entries for the first authoritative survivorship sources relevant to the pilot region and topic set, each with verified reuse terms, usage mode, and provenance, ready to enable M2 directory entry authoring and M3 educational content.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

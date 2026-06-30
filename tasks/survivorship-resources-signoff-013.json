@@ -1,0 +1,36 @@
+{
+  "id": "survivorship-resources-signoff-013",
+  "title": "Oncologist + patient-advocate sign-off pass on all M3 content (version-scoped, recorded)",
+  "project": "survivorship-resources",
+  "type": "research",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["cancer", "survivorship", "health"],
+  "riskTier": "high",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "All patient-facing educational content in survivorship-resources is riskTier high and cannot be published without recorded, version-scoped oncologist + patient-advocate sign-off. The expert holds a veto on 'safe to publish' — a maintainer cannot override a clinical 'do not publish.' This task is the expert review and sign-off pass that gates M3 publication. Reviewers must be credentialed (oncologist/survivorship clinician and a patient advocate), free of conflicts of interest with listed organizations (recusal mandatory), and their sign-off is version-scoped to the specific content version + citation set they reviewed. No expert, no publish. Gated on secured expert reviewers (TO BE SECURED).",
+  "objective": "Conduct the oncologist + patient-advocate review of all M3 educational explainers (task 012), record version-scoped sign-off (or a 'do not publish' veto) in the reviewers ledger for 100% of M3 content, and apply any required changes before publication. Disagreements are logged and escalated rather than overridden.",
+  "acceptanceCriteria": [
+    "Oncologist and patient-advocate sign-off is recorded in the reviewers ledger for 100% of M3 content before any explainer is published, with the sign-off version-scoped to the specific content version and citation set reviewed",
+    "Advocate plain-language sign-off is recorded separately, confirming the content is clear, appropriately toned, and suitable for the survivor audience",
+    "Any 'do not publish' by the expert blocks publication of that content (veto); disagreements are logged and escalated to Elyos governance or a second credentialed reviewer — not overridden by the maintainer",
+    "Reviewer COI recusals are applied: any reviewer with an employment, funding, or governance relationship with a listed organization recuses from that content",
+    "Sign-off does not carry forward to edited versions — any edit to a signed-off explainer requires re-sign-off before that version publishes",
+    "Reviewers' names appear in the ledger only for versions they approved and with consent; sign-off does not imply endorsement of content they did not review",
+    "The sign-off record document lists reviewer credentials, date, content version, and any conditions or restrictions"
+  ],
+  "resources": [
+    "PLAN.md",
+    "TASKS.md",
+    "CLAUDE.md",
+    "tasks/survivorship-resources-policy-001.json",
+    "tasks/survivorship-resources-content-012.json"
+  ],
+  "output": "A reviewers-ledger document recording version-scoped oncologist + patient-advocate sign-off (or veto) for 100% of M3 educational explainers, with reviewer credentials, dates, content versions, COI disclosures/recusals, and any conditions — the gate that allows M3 content to publish.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

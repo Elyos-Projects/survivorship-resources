@@ -1,0 +1,36 @@
+{
+  "id": "survivorship-resources-eval-015",
+  "title": "Accuracy/groundedness spot-check eval (sample entries + explainers vs. source, region, currency) + scheduled re-verification job",
+  "project": "survivorship-resources",
+  "type": "code",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": ["cancer", "survivorship", "health", "open-data", "tooling"],
+  "riskTier": "high",
+  "urgent": false,
+  "deliverable": "pr",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Before the directory and educational content can be handed to a partner for distribution to survivors, the project needs an accuracy and groundedness check: a sampled audit that verifies a representative set of entries and explainers against their stated sources, region tags, and currency (not past validUntil). Failures must block release. Additionally, currency enforcement cannot be a one-time CI check — a scheduled re-verification job must run continuously so that entries and crisis lines are flagged or withheld as they decay, even between human review cycles. Depends on the verification pipeline (task 007) and the static site (task 014).",
+  "objective": "Implement an accuracy/groundedness spot-check eval that audits a sample of directory entries and educational explainers against their source, region, and currency, blocking release on failures; and implement a scheduled link-check + re-verification job that runs continuously and asserts the staleness fail-safe (including crisis withhold-on-stale) end-to-end.",
+  "acceptanceCriteria": [
+    "A spot-check eval audits a representative sample of directory entries against their source (does the entry reflect what the source actually says?), region (does regionServed match the source?), and currency (is the entry within its validUntil window?); failures block release",
+    "A spot-check eval audits a representative sample of educational explainers against their sources for accuracy/groundedness (every claim traceable to a vetted source) and currency",
+    "The scheduled re-verification job runs link-check and re-verification automatically on a defined cadence; outputs a report of flagged and withheld entries",
+    "Staleness fail-safe is verified end-to-end: a crisis entry past validUntil is withheld in the scheduled job output, not just in CI fixtures",
+    "Both the eval and the scheduled job are reviewed end-to-end with the actual (or representative) dataset before partner handoff",
+    "Reviewed and signed off by the maintainer and at least one expert (oncologist or patient advocate) once secured"
+  ],
+  "resources": [
+    "PLAN.md",
+    "TASKS.md",
+    "CLAUDE.md",
+    "tasks/survivorship-resources-verify-007.json",
+    "tasks/survivorship-resources-directory-010.json",
+    "tasks/survivorship-resources-content-012.json"
+  ],
+  "output": "A merged PR containing the accuracy/groundedness spot-check eval (source, region, currency audits with release-blocking on failure) and a scheduled link-check + re-verification job (with end-to-end staleness fail-safe verification including crisis withhold-on-stale), ready for M5 partner handoff.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "MIT"
+}

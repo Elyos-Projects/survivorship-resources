@@ -1,0 +1,38 @@
+{
+  "id": "survivorship-resources-site-014",
+  "title": "Accessible static directory (WCAG 2.2 AA, region selector, topic filter, plain language) + CC-BY open-data export",
+  "project": "survivorship-resources",
+  "type": "code",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": ["cancer", "survivorship", "health", "open-data", "accessibility"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "pr",
+  "tokenEstimate": "large",
+  "status": "open",
+  "context": "Survivors and caregivers need to be able to find and use the directory — an accessible published surface is what turns verified data into a usable resource. The static site must meet WCAG 2.2 AA on core flows, offer a region selector (so survivors see only resources that serve them), a topic filter (by late-effect topic), plain-language UI, and a persistent 'not medical advice' frame on every patient-facing surface. It also generates a CC-BY-4.0 open-data export so partner organizations can import the dataset. Depends on the verified directory (task 010), verified helplines (task 011), and signed-off educational content (tasks 012, 013).",
+  "objective": "Build the accessible static directory site (region selector, topic filter, plain-language UI, WCAG 2.2 AA, 'not medical advice' frame on every patient-facing surface) and generate the CC-BY-4.0 open-data export with attribution preserved. No restricted-license text is copied into the export.",
+  "acceptanceCriteria": [
+    "Core flows (directory browsing, region selection, topic filtering, explainer reading) meet WCAG 2.2 AA; verified by automated and manual accessibility audit",
+    "Region selector ensures survivors see only resources in their regionServed; zero region-mismatch in the published UI",
+    "Topic filter allows filtering by late-effect topic; all topics in the pilot set are filterable",
+    "Plain-language UI with the persistent 'This is general education, not medical advice — consult your care team' frame on every patient-facing surface",
+    "CC-BY-4.0 open-data export is generated with attribution to primary sources preserved; no restricted-license text is copied into the export",
+    "The site is static (no server-side processing of survivor data); no survivor PII is collected or stored",
+    "All guardrails remain in force on the published surface: for-profit entries flagged, unverified crisis lines withheld, stale entries flagged/withheld",
+    "Reviewed and signed off by the maintainer and at least one expert (oncologist or patient advocate) once secured"
+  ],
+  "resources": [
+    "PLAN.md",
+    "TASKS.md",
+    "CLAUDE.md",
+    "tasks/survivorship-resources-directory-010.json",
+    "tasks/survivorship-resources-helplines-011.json",
+    "tasks/survivorship-resources-content-012.json"
+  ],
+  "output": "A merged PR containing the accessible static directory site (WCAG 2.2 AA, region selector, topic filter, plain-language UI, 'not medical advice' frame) and the CC-BY-4.0 open-data export pipeline, ready for the evaluation and hardening task (task 015).",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "MIT"
+}

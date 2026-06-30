@@ -1,0 +1,37 @@
+{
+  "id": "survivorship-resources-pediatric-021",
+  "title": "Pediatric/AYA late-effects expansion (long-term follow-up)",
+  "project": "survivorship-resources",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "low",
+  "domain": ["cancer", "survivorship", "health", "open-data"],
+  "riskTier": "high",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "large",
+  "status": "open",
+  "context": "Pediatric and adolescent/young-adult (AYA) cancer survivors face distinct late-effect profiles (growth and development effects, fertility impacts starting in childhood, COG-style long-term follow-up protocols) that differ significantly from adult survivor late effects. Expanding survivorship-resources to cover this population requires specialist reviewers (pediatric oncologist or COG-experienced clinician, plus an AYA patient advocate), appropriate audience tagging, and cite-and-link to COG-style long-term follow-up guidance. This is a future/backlog task requiring specialist reviewer profile and dedicated AYA/pediatric audience content. All content is education only, not medical advice, and must be signed off by the specialist reviewers before publication.",
+  "objective": "Write plain-language late-effect educational content for the pediatric/AYA survivor audience, covering the distinct late-effect profile of this population, sourced from open long-term follow-up guidance (e.g. COG LTFU guidelines cited and linked, not copied), written at an appropriate reading level, and carrying the 'not medical advice — consult your care team' frame, with specialist pediatric oncologist + AYA patient advocate sign-off before publication.",
+  "acceptanceCriteria": [
+    "Content is scoped to the pediatric and AYA survivor audience with appropriate audience tagging (pediatric, AYA); covers late-effect topics distinct to or prioritized in this population",
+    "COG-style long-term follow-up guidance is cited and linked, not copied (cite-and-link default); license verified for any specific reuse",
+    "Every statement is sourced with provenance from vetted open sources; no LLM-invented facts or citations",
+    "Carries the persistent 'This is general education, not medical advice — consult your care team' frame on every surface",
+    "Reviewed and signed off by a pediatric oncologist or COG-experienced clinician AND an AYA patient advocate before publication; sign-off is recorded in the reviewers ledger, version-scoped",
+    "Reviewer COI recusals applied; specialist reviewer profile distinct from adult-oncology reviewer",
+    "Education only: no individualized advice, triage, treatment or screening recommendations",
+    "Oncologist and patient-advocate sign-off recorded for 100% of patient-facing content before publication"
+  ],
+  "resources": [
+    "PLAN.md",
+    "TASKS.md",
+    "CLAUDE.md",
+    "tasks/survivorship-resources-policy-001.json",
+    "tasks/survivorship-resources-sources-006.json"
+  ],
+  "output": "Plain-language educational content for the pediatric/AYA late-effects audience, sourced from vetted open guidance (cite-and-link for COG LTFU), 'not medical advice' framed, specialist-oncologist and AYA-advocate signed off, and audience-tagged for pediatric and AYA survivors.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

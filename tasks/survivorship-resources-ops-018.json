@@ -1,0 +1,33 @@
+{
+  "id": "survivorship-resources-ops-018",
+  "title": "Maintenance rotation + re-verification cadence + outcomes tracking + gated second-region process",
+  "project": "survivorship-resources",
+  "type": "maintenance",
+  "lane": "donated",
+  "priority": "medium",
+  "domain": ["cancer", "survivorship", "health", "open-data"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "After delivery, survivorship-resources must be sustainably maintained so that currency is enforced at runtime, outcomes are tracked, and expansion to a second region or topic set is done rigorously rather than opportunistically. The maintenance rotation owns the dataset and pipeline; the crisis-line re-verification cadence (shortest) must be named; content re-review and re-sign-off must be triggered by cited-guideline updates or window lapse. Outcomes — survivors reached, resources reached, region-mismatch incidents, broken-link/stale counts — must be tracked (not vanity metrics). Adding a second region requires a full gated process with expert sign-off. Depends on the closed-loop handoff (task 017).",
+  "objective": "Document and establish the maintenance rotation, crisis-line re-verification cadence, content re-review + re-sign-off triggers, outcome tracking framework, and gated process for adding a second region or topic set — so survivorship-resources is sustainably maintained with currency enforced at runtime and expansion done rigorously.",
+  "acceptanceCriteria": [
+    "A named maintenance rotation is established with clear ownership of the dataset, pipeline, and crisis-line re-verification",
+    "The crisis-line shortest re-verification cadence is named and scheduled; content re-review and re-sign-off is triggered on cited-guideline updates or validUntil lapse",
+    "Outcomes are tracked: survivors reached, resources reached, region-mismatch incidents (target 0), broken-link/stale counts — engagement and vanity metrics (page views, entry counts) are explicitly excluded",
+    "A documented, expert-gated process for adding a second region or topic set is defined, requiring full source re-vetting, entry re-verification, and expert re-sign-off before any new region/topic ships",
+    "The maintenance document is reviewed and signed off by the maintainer and the steward"
+  ],
+  "resources": [
+    "PLAN.md",
+    "TASKS.md",
+    "CLAUDE.md",
+    "tasks/survivorship-resources-handoff-017.json"
+  ],
+  "output": "A maintenance and operations document defining the named maintenance rotation, crisis-line re-verification cadence, content re-review/re-sign-off triggers, outcome tracking framework (survivors reached, resources reached, region-mismatch/staleness counts), and the gated process for second-region/topic-set expansion — enabling durable, currency-enforced operation after delivery.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

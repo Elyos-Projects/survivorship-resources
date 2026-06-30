@@ -1,0 +1,37 @@
+{
+  "id": "survivorship-resources-crisis-008",
+  "title": "Crisis-line live-verification protocol implementation (second check + region match + withhold-on-stale)",
+  "project": "survivorship-resources",
+  "type": "code",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["cancer", "survivorship", "health", "open-data", "safety"],
+  "riskTier": "high",
+  "urgent": false,
+  "deliverable": "pr",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Crisis and helpline entries are the highest-stakes data in survivorship-resources: an out-of-date or mismatched crisis number reaching a vulnerable survivor is a safety incident. The editorial policy (task 001) mandates a stricter protocol for crisis lines — live verification against the operator's official source, a mandatory second check, region and hours capture, a short re-verification cadence, and runtime withholding (not just flagging) of stale entries. This task implements that protocol in code, building on the entry schema (task 003) and the general verification pipeline (task 007), so that the crisis-line safety contract is enforced automatically and not just stated editorially.",
+  "objective": "Implement the crisis-line live-verification protocol: live-verify each helpline/crisis entry against the operator's official source, enforce a mandatory second check, capture regionServed and hours, apply the shortest re-verification cadence, and withhold (not merely flag) any crisis entry past its validUntil at runtime until re-verified. An unverifiable crisis line must not be listable.",
+  "acceptanceCriteria": [
+    "Each crisis/helpline entry is live-verified against the operator's official source with a mandatory second check; the protocol records the verification outcome, verifier, and timestamp",
+    "regionServed and operating hours are captured as required fields for every crisis entry",
+    "An unverifiable crisis line (cannot be live-verified against the operator's official source) cannot be added to the dataset",
+    "At runtime, a crisis entry past its validUntil is withheld (not just flagged) until re-verified; this is tested end-to-end with a fixture that passes validUntil and asserts withhold behavior",
+    "The shortest re-verification cadence is applied to crisis entries and is configured and tested separately from the cadence for standard directory entries",
+    "Protocol implementation is tested with fixtures covering: verified line (passes), unverifiable line (blocked), stale line (withheld), region mismatch (blocked)",
+    "Reviewed and signed off by the crisis-line verification owner and a credentialed expert (oncologist or patient advocate) once secured"
+  ],
+  "resources": [
+    "PLAN.md",
+    "TASKS.md",
+    "CLAUDE.md",
+    "tasks/survivorship-resources-policy-001.json",
+    "tasks/survivorship-resources-schema-003.json",
+    "tasks/survivorship-resources-verify-007.json"
+  ],
+  "output": "A merged PR implementing the crisis-line live-verification protocol (second check, region match, withhold-on-stale, shortest re-verify cadence) with end-to-end tests demonstrating the protocol enforces the stated safety contract for each scenario.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "MIT"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "survivorship-resources-sourcing-004",
+  "title": "Source-vetting / license-clearance framework + Source register format (open/aggregate/de-identified only)",
+  "project": "survivorship-resources",
+  "type": "design-spec",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["cancer", "survivorship", "health", "open-data", "safety"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "survivorship-resources draws on authoritative survivorship sources — national cancer institutes, guideline bodies, disease charities, government health services, and aggregate epidemiology datasets — each with different and sometimes restrictive reuse terms. A binding cancer guardrail requires that every source's license is verified and recorded before any content ships, and that only open-access, aggregate, or de-identified material is used. Without a defined per-source checklist and a Source register format, individual contributors cannot consistently apply the guardrail and downstream data tasks (task 006) have no standard to follow. This framework is the prerequisite for all source vetting and content work. Depends on the editorial & safety policy spec (task 001).",
+  "objective": "Define the per-source vetting checklist (open/aggregate/de-identified confirmation, reuse-terms verification, usage-mode assignment, provenance capture) and the Source register format (name, citation, URL, retrievalDate, licenseStatus, usage mode) that all downstream sourcing work must populate before a source can be used in directory entries or educational content.",
+  "acceptanceCriteria": [
+    "Defines the per-source checklist: confirm open/aggregate/de-identified status; verify and record reuse terms; assign usage mode (cite-and-link default vs. reuse-with-attribution only where license permits); record provenance fields",
+    "A source with unverified reuse terms cannot be used downstream — the framework states this as a blocking rule, not a guideline",
+    "Source register format captures name, citation, URL, retrievalDate, licenseStatus, and usage mode as required fields",
+    "The framework explicitly addresses the known source categories: NCI/government content (public domain but verify per item), guideline bodies and disease charities (typically copyrighted — cite-and-link default), WHO/international bodies (often CC BY-NC-SA — check share-alike/NC implications), SEER/GLOBOCAN (aggregate, attribution required)",
+    "Cite-and-link is stated as the default; reuse-with-attribution is opt-in after recorded verification",
+    "Framework is consistent with the editorial & safety policy spec (task 001) and is ready to be applied by task 006 (source vetting data task)",
+    "Reviewed and signed off by the maintainer and at least one expert (oncologist or patient advocate) once secured"
+  ],
+  "resources": [
+    "PLAN.md",
+    "TASKS.md",
+    "CLAUDE.md",
+    "tasks/survivorship-resources-policy-001.json"
+  ],
+  "output": "A source-vetting and license-clearance framework document including the per-source checklist and the Source register format, serving as the mandatory procedure that task 006 (source vetting) and all downstream content tasks follow.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

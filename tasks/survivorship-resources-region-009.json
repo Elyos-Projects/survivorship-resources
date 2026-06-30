@@ -1,0 +1,35 @@
+{
+  "id": "survivorship-resources-region-009",
+  "title": "Region taxonomy + regionServed granularity rules (zero region-mismatch)",
+  "project": "survivorship-resources",
+  "type": "data",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["cancer", "survivorship", "health", "open-data"],
+  "riskTier": "medium",
+  "urgent": false,
+  "deliverable": "dataset",
+  "tokenEstimate": "small",
+  "status": "open",
+  "context": "Region-awareness is a safety property in survivorship-resources: a survivor shown a helpline or program that does not actually serve their region has been actively misdirected. The region taxonomy and regionServed granularity rules determine how entries are tagged and how the region-scoping test (task 007) validates them. Without a defined taxonomy, contributors use inconsistent region values, the scoping test cannot enforce zero-mismatch, and crisis-line region matching (task 008) has no reference to work against. Depends on the entry schema (task 003).",
+  "objective": "Define the region taxonomy (country + optional subnational granularity — national, state/province, city) and the regionServed granularity rules that guarantee zero region-mismatch: how fine-grained regionServed must be for different resource types (especially crisis lines), how entries are tagged when a resource covers multiple regions, and how the scoping test validates claims. Deliver the taxonomy as a version-controlled dataset that the schema (task 003) and verification pipeline (task 007) reference.",
+  "acceptanceCriteria": [
+    "Region taxonomy covers the pilot region with appropriate national and subnational granularity levels (national, state/province, city as applicable)",
+    "Granularity rules specify the minimum required granularity for crisis-line entries (the highest-stakes case) to guarantee zero region mismatch",
+    "Rules address multi-region coverage (entries that serve more than one region or subregion)",
+    "The taxonomy is structured so the region-scoping test (task 007) can validate any entry's regionServed claim against it",
+    "Dataset is version-controlled and can be imported/referenced by the entry schema and verification pipeline",
+    "Reviewed and signed off by the maintainer"
+  ],
+  "resources": [
+    "PLAN.md",
+    "TASKS.md",
+    "CLAUDE.md",
+    "tasks/survivorship-resources-schema-003.json",
+    "tasks/survivorship-resources-scope-002.json"
+  ],
+  "output": "A version-controlled region taxonomy dataset (JSON or YAML) defining the region hierarchy and regionServed granularity rules for the pilot region, serving as the reference for the entry schema and the region-scoping validation in the verification pipeline.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

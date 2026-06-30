@@ -1,0 +1,38 @@
+{
+  "id": "survivorship-resources-content-012",
+  "title": "Plain-language late-effect explainers (pilot topics), sourced, not-medical-advice framed, grade 6–8",
+  "project": "survivorship-resources",
+  "type": "writing",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["cancer", "survivorship", "health", "open-data"],
+  "riskTier": "high",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "large",
+  "status": "open",
+  "context": "Plain-language educational explainers about cancer late effects are the second pillar of survivorship-resources — they orient survivors and caregivers toward the right questions and services. As patient-facing oncology educational content, these are riskTier high and cannot be published without recorded oncologist + patient-advocate sign-off. The explainers are education only (never medical advice, diagnosis, or individualized recommendations), sourced from vetted open sources only (no copyrighted text copied, no LLM-invented citations), written to a grade 6–8 reading level, and carry the persistent 'not medical advice — consult your care team' frame on every surface. This task is gated on secured expert reviewers (TO BE SECURED) and on the pilot topic scope decision (task 002) and source vetting (task 006).",
+  "objective": "Draft one plain-language explainer per pilot late-effect topic, each sourced from vetted open sources, written to a grade 6–8 reading level, framed 'general education, not medical advice — consult your care team', education-only in scope, and ready for oncologist + patient-advocate sign-off in task 013. LLM may assist drafting but is never the source of facts or citations.",
+  "acceptanceCriteria": [
+    "One explainer per pilot late-effect topic (from the scope decided in task 002); content is education only — no individualized advice, triage, treatment recommendations, or screening recommendations",
+    "Every factual statement in every explainer is sourced (provenance coverage): each claim cites a vetted source from the Source register (task 006); no LLM-invented facts or citations",
+    "Every explainer carries the persistent 'This is general education, not medical advice — consult your care team' frame",
+    "Written to a grade 6–8 reading level (e.g. Flesch-Kincaid target); readability measurement is recorded",
+    "Each explainer links to the relevant verified directory entries for the topic",
+    "No copyrighted source text is copied; original content only, citing sources",
+    "Drafted for review but not published until oncologist + patient-advocate sign-off is recorded in task 013",
+    "Oncologist and patient-advocate sign-off on all M3 content recorded before publication, per task 013"
+  ],
+  "resources": [
+    "PLAN.md",
+    "TASKS.md",
+    "CLAUDE.md",
+    "tasks/survivorship-resources-policy-001.json",
+    "tasks/survivorship-resources-sources-006.json",
+    "tasks/survivorship-resources-directory-010.json"
+  ],
+  "output": "A set of plain-language educational explainers (one per pilot late-effect topic), sourced with full provenance, grade 6–8 reading level, 'not medical advice' framed, education-only in scope, and ready for expert review and sign-off in task 013 before publication.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

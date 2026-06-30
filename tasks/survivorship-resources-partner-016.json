@@ -1,0 +1,37 @@
+{
+  "id": "survivorship-resources-partner-016",
+  "title": "Secure distribution partner + steward; independent guardrail/verification audit; expert sign-off current",
+  "project": "survivorship-resources",
+  "type": "research",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["cancer", "survivorship", "health"],
+  "riskTier": "high",
+  "urgent": false,
+  "deliverable": "document",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "The project's Definition of Shipped requires a real survivorship program or advocacy partner distributing the directory to real survivors. Without a secured partner and steward, the project cannot reach its beneficiaries regardless of how well-verified the content is. This task executes the dated partner-acquisition plan (region by 2026-08-31, experts by 2026-10-31, partner by 2026-12-31) and the build-vs-mothball/pivot decision rule: if no partner is secured by approximately 2027-03-31, the project either pivots (hands the verified dataset to an existing cancer-information charity) or mothballs to maintenance-only. It also ensures an independent audit of verification controls, region-correctness, and crisis-line currency, and confirms all educational content has current recorded expert sign-off. Depends on tasks 013, 014, 015.",
+  "objective": "Secure a real distribution partner (survivorship program, advocacy nonprofit, or children's-oncology long-term-follow-up clinic) and a named steward; commission an independent audit of verification, region-correctness, and crisis-line currency; confirm all patient-facing educational content has current recorded oncologist + patient-advocate sign-off; and document the outcome of the partner-acquisition plan (or the pivot/mothball decision if dates slip).",
+  "acceptanceCriteria": [
+    "A real survivorship program, cancer-advocacy nonprofit, or children's-oncology long-term-follow-up clinic is secured as the distribution partner; a named steward is assigned; verifiedNeed is updated to true",
+    "An independent audit of the verification pipeline, region-correctness, and crisis-line currency is completed; all audit findings are addressed before handoff",
+    "All patient-facing educational content has current recorded oncologist + patient-advocate sign-off (per task 013); sign-off is version-current (not expired)",
+    "License and provenance confirmed current for all shipped sources",
+    "The outcome of the dated partner-acquisition plan is documented: either the secured partner and handoff date, or the decision to pivot (transfer the verified dataset to an existing cancer-information charity) or mothball — recorded in governance",
+    "If no partner is secured by approximately 2027-03-31, the build-vs-mothball/pivot decision is made and recorded rather than continuing to build to no audience",
+    "Reviewed and signed off by the steward and at least one expert (oncologist or patient advocate)"
+  ],
+  "resources": [
+    "PLAN.md",
+    "TASKS.md",
+    "CLAUDE.md",
+    "tasks/survivorship-resources-signoff-013.json",
+    "tasks/survivorship-resources-site-014.json",
+    "tasks/survivorship-resources-eval-015.json"
+  ],
+  "output": "A partner-acquisition and audit document recording: the secured distribution partner and steward (or the pivot/mothball decision with rationale); results of the independent verification/region/crisis-line audit; confirmation that all educational content has current expert sign-off; and the handoff readiness assessment.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}

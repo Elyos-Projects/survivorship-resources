@@ -1,0 +1,36 @@
+{
+  "id": "survivorship-resources-helplines-011",
+  "title": "Pilot region verified helpline/crisis-line entries (live-verified, region-matched)",
+  "project": "survivorship-resources",
+  "type": "data",
+  "lane": "donated",
+  "priority": "high",
+  "domain": ["cancer", "survivorship", "health", "open-data", "safety"],
+  "riskTier": "high",
+  "urgent": false,
+  "deliverable": "dataset",
+  "tokenEstimate": "medium",
+  "status": "open",
+  "context": "Helpline and crisis-line entries are the highest-stakes data in the project. An out-of-date or region-mismatched crisis number reaching a vulnerable survivor at a critical moment is a safety incident. Every crisis entry must be live-verified against the operator's official source with a mandatory second check, tagged with regionServed and hours, and configured for the shortest re-verification cadence. At runtime, stale crisis entries are withheld, not just flagged. This task authors the pilot region's helpline/crisis-line dataset, applying the crisis-line verification protocol (task 008) to every entry. Depends on tasks 008 and 009.",
+  "objective": "Author and live-verify the pilot region's helpline and crisis-line dataset, applying the full crisis-line verification protocol: live verification against the operator's official source, mandatory second check, regionServed and hours capture, and withhold-on-stale configuration. Achieve zero unverified crisis lines shipped and zero region mismatches.",
+  "acceptanceCriteria": [
+    "Every helpline/crisis entry is live-verified against the operator's official source with a mandatory second check; verification outcome, verifier, and timestamp are recorded",
+    "regionServed and operating hours are captured for every entry; zero region mismatches",
+    "Zero unverified crisis lines shipped — any line that cannot be live-verified is not listed",
+    "Withhold-on-stale is active for every crisis entry: entries past validUntil are withheld at runtime until re-verified",
+    "The shortest re-verification cadence is applied and configured for every crisis entry",
+    "All entries validate against the directory entry schema (task 003) with isCrisisLine set",
+    "Reviewed and signed off by the crisis-line verification owner and a credentialed expert (oncologist or patient advocate) once secured"
+  ],
+  "resources": [
+    "PLAN.md",
+    "TASKS.md",
+    "CLAUDE.md",
+    "tasks/survivorship-resources-crisis-008.json",
+    "tasks/survivorship-resources-region-009.json"
+  ],
+  "output": "A version-controlled dataset of pilot-region helpline and crisis-line entries, each live-verified (with mandatory second check), region-matched, schema-valid, and configured for the shortest re-verification cadence with withhold-on-stale active — zero unverified crisis lines, zero region mismatches.",
+  "requestor": "TO BE SECURED",
+  "verifiedNeed": false,
+  "outputLicense": "CC-BY-4.0"
+}
