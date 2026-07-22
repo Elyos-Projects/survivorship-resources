@@ -1,6 +1,6 @@
 # Competitive & Improvement Analysis — `survivorship-resources`
 
-> Scope: Elyos cancer-wide survivorship/late-effects **resource directory** (the general sibling of
+> Scope: Hee-Lee Oss cancer-wide survivorship/late-effects **resource directory** (the general sibling of
 > `ewing-survivorship-late-effects`). Open, verified, region-aware directory + oncologist/advocate-reviewed
 > plain-language explainers. Medium-to-high risk, survivor-facing. Education only, "not medical advice."
 > Sources analyzed: `PLAN.md` v0.1.0, `TASKS.md` v0.1.0, `planning/ROADMAP.md` (Track 8). Web research dated 2026-06-29.
@@ -216,7 +216,7 @@ white space:
    for the exact audience (clinicians won't hand survivors an unaudited list).
 3. **An engine, not a one-off.** The schema + source-register + verification pipeline + staleness fail-safe is a
    **reusable verified-health-resource-directory engine** (see §7). Incumbents built bespoke portals; we build infra
-   multiple Elyos projects consume.
+   multiple Hee-Lee Oss projects consume.
 4. **vs `ewing-survivorship-late-effects` — complementary, not competing.** That sibling is **disease-specific,
    pediatric→AYA, deep late-effects content** (COG-style long-term follow-up, narrow population, riskTier med). This
    project is the **cancer-wide, breadth-first directory + general explainers**. The winning design: **shared
@@ -312,7 +312,7 @@ white space:
   (education-only, expert-reviewed); pairs with each explainer. Already hinted at in backlog (`careplan-022`).
 - **Generalized `verified-health-resource-directory` engine** — extract schema + source-register + verification
   pipeline + staleness fail-safe + accessibility/expert-review gate as a **standalone reusable package** that any
-  Elyos health-resource project (cancer or otherwise) instantiates. This is the highest-leverage spin-off.
+  Hee-Lee Oss health-resource project (cancer or otherwise) instantiates. This is the highest-leverage spin-off.
 - **MCP server** — expose the verified, region-filtered directory + provenance as **read-only MCP tools**
   (`search_resources(region, topic, audience)`, `get_provenance(id)`, `verify_crisis_line(region)`), so survivorship-
   clinic chatbots / care-team tools can query *vetted, region-correct, currency-checked* resources instead of

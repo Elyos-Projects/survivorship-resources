@@ -213,14 +213,14 @@ or the neutral listing/verification process).
 This is a **content + data** project, not an application. The architecture is a **verified content
 pipeline** producing an **open dataset** and an **accessible published directory**.
 
-**Tooling / stack.** TypeScript, ESM, pnpm (Elyos convention). Node scripts for ingest, validation,
+**Tooling / stack.** TypeScript, ESM, pnpm (Hee-Lee Oss convention). Node scripts for ingest, validation,
 link-checking, and staleness/region checks. **JSON Schema + Ajv** for entry validation (consistent
 with `packages/schema`). Source data as version-controlled **JSON/YAML** (+ CSV export). A **static
 site** (plain-language, accessible, offline-friendly) generated from the dataset. Any LLM assistance
 (drafting plain-language copy, normalizing entries) runs behind a thin **provider-neutral LLM client**
 (Anthropic Claude per the Claude API skill) and **never** invents facts, contacts, or citations —
 every assertion is grounded in a vetted `Source` and human/expert-verified. No agent-specific logic in
-the core (Elyos core/adapter rule).
+the core (Hee-Lee Oss core/adapter rule).
 
 **Pipeline stages**
 
@@ -359,7 +359,7 @@ into our CC-BY output — we cite-and-link instead, keeping the output cleanly C
 **Privacy / PII stance (conservative).** The project handles **no survivor PII** — there is no
 intake, account, or personal-health-data path. The only personal data involved is **expert reviewers'
 and contributors'** names/credentials, recorded **with consent** in a reviewers ledger. No secrets,
-tokens, or PII in logs, receipts, or committed files (Elyos rule).
+tokens, or PII in logs, receipts, or committed files (Hee-Lee Oss rule).
 
 **Attribution.** Every source is cited; redistribution preserves attribution per CC-BY. Expert
 reviewers are credited (with consent), version-scoped to what they approved.
@@ -473,7 +473,7 @@ partner by ~2027-03-31 it **pivots or mothballs** rather than publishing to no o
 ## Work breakdown
 
 The itemized, schema-mapped backlog lives in **`TASKS.md`**: ~18 tasks across milestones M0–M6 plus a
-future backlog, each mapped to the Elyos Task JSON schema, with per-task acceptance criteria for the
+future backlog, each mapped to the Hee-Lee Oss Task JSON schema, with per-task acceptance criteria for the
 most important items, milestone Definitions of Done, and a complete, schema-valid example Task JSON
 for the first M0 task (the editorial & safety policy spec). The first build item is the **editorial &
 safety policy specification** (cancer guardrails, "not medical advice" framing, crisis-line
@@ -505,7 +505,7 @@ slip.
   appear in the ledger only for the versions they approved, with consent, and may not imply
   endorsement of the whole product or of content they did not review. **Disagreement fallback:** the
   expert holds a **veto on whether HIGH-tier content is safe to publish** — a maintainer cannot
-  override a "do not publish" on substance; the disagreement is logged and escalated to Elyos
+  override a "do not publish" on substance; the disagreement is logged and escalated to Hee-Lee Oss
   governance / a second credentialed reviewer; where a single reviewer is a single point of failure,
   the project secures a **second expert** before relying on contested content.
 - **Steward (last-mile owner): TO BE SECURED** — owns the partner relationship, distribution, and
@@ -513,7 +513,7 @@ slip.
 - **Partner / requestor: TO BE SECURED** — the survivorship program, advocacy nonprofit, or
   children's-oncology follow-up clinic distributing to survivors.
 - **Community / board:** dataset-license edge cases and any "is this source open/reusable?" disputes
-  go through Elyos governance.
+  go through Hee-Lee Oss governance.
 
 ---
 
@@ -526,9 +526,9 @@ slip.
   survivorship content, survivorship long-term-follow-up guideline bodies, reputable national cancer
   charities, oncology-society patient sites, verified helpline operators, and **aggregate** SEER /
   GLOBOCAN for context — **each with verified reuse terms and recorded provenance**.
-- **Elyos pieces:** `packages/schema` (Task JSON + Ajv pattern for the entry schema), `CLAUDE.md`
+- **Hee-Lee Oss pieces:** `packages/schema` (Task JSON + Ajv pattern for the entry schema), `CLAUDE.md`
   (work rules + refusal guardrails + cancer-domain rules), `docs/good-deed-definition.md` (risk
-  tiers), `planning/ROADMAP.md` (Track 8 cancer guardrails), Elyos governance for license/edge cases.
+  tiers), `planning/ROADMAP.md` (Track 8 cancer guardrails), Hee-Lee Oss governance for license/edge cases.
 - **Human/decision dependencies (critical path):** the **pilot region + topic decision (M0, gates
   M2–M6)** — fixes the corpus, reuse legality, and reviewer profile; **secured oncologist + advocate
   reviewers** (block M3 content); a **secured partner + steward** (block M5).
@@ -571,7 +571,7 @@ malicious "resource" contribution).
 - **Crisis-line safety controls** — live-verify + second check + region match + withhold-on-stale.
 - **License/provenance enforcement in CI** — provenance-coverage and license-status checks block
   merges; no-copied-text editorial review.
-- **No secrets/PII in logs, receipts, or committed files** (Elyos rule); any API key for the LLM
+- **No secrets/PII in logs, receipts, or committed files** (Hee-Lee Oss rule); any API key for the LLM
   client is env-only and never committed.
 - **Abuse/misuse prevention** — the refused-content set (medical advice, individualized risk,
   for-profit promotion/ranking, unverified crisis numbers, controlled/identifiable data, copyrighted
@@ -613,7 +613,7 @@ found.
   + deadline (2026-08-31) are fixed.
 - **Dataset license: CC-BY-4.0 vs CC0?** CC-BY preserves attribution to primary sources and our
   verification metadata; CC0 maximizes downstream import (e.g. into a partner's system). Needs an
-  Elyos governance decision. (Educational content: CC-BY-4.0; tooling code: MIT.)
+  Hee-Lee Oss governance decision. (Educational content: CC-BY-4.0; tooling code: MIT.)
 - **Reviewer compensation/credit** — volunteer vs. a future **funded lane** for expert review hours
   (with a hard budget cap) **without compromising independence**? Recusal/COI, version-scoping, and
   name-use limits are specified in *Governance*; compensation model is open.
@@ -630,11 +630,11 @@ found.
 
 ## References
 
-- Elyos work rules & refusal guardrails (incl. cancer-domain rules): `CLAUDE.md`
+- Hee-Lee Oss work rules & refusal guardrails (incl. cancer-domain rules): `CLAUDE.md`
 - Good-deed definition & risk tiers: `docs/good-deed-definition.md`
 - Portfolio roadmap + **Track 8 cancer guardrails**: `planning/ROADMAP.md`
 - Task JSON schema (+ Ajv pattern reused for the entry schema): `packages/schema/src/schemas.ts`
-- Sibling Elyos plan for house style (HIGH-tier, expert-gated): `planning/projects/public-official-guide/{PLAN,TASKS}.md`
+- Sibling Hee-Lee Oss plan for house style (HIGH-tier, expert-gated): `planning/projects/public-official-guide/{PLAN,TASKS}.md`
 - Aggregate epidemiology sources (context only): SEER (U.S.), GLOBOCAN (IARC) — aggregate,
   attribution required
 - Survivorship long-term-follow-up guidance and national cancer-information sources — **each to be
@@ -707,7 +707,7 @@ sections above (not left as suggestions).
 
 ## Review sign-off
 
-**Reviewed for completeness and correctness against the PLAN_SPEC 17-section structure, the Elyos
+**Reviewed for completeness and correctness against the PLAN_SPEC 17-section structure, the Hee-Lee Oss
 CLAUDE.md rules, the good-deed definition + risk tiers, and the binding cancer guardrails.**
 
 - **Structure:** all 17 required H2 sections present and in order; Appendix A (25 applied improvements)
@@ -721,7 +721,7 @@ CLAUDE.md rules, the good-deed definition + risk tiers, and the binding cancer g
   crisis/helpline data is safety-critical with withhold-on-stale. ✔
 - **Honesty:** no partner/expert invented — `TO BE SECURED` / `verifiedNeed: false` throughout, with a
   dated acquisition plan and a build-vs-mothball/pivot decision rule. ✔
-- **Elyos conventions:** agent-neutral core (LLM only drafts/normalizes, never sources facts), TS/ESM/
+- **Hee-Lee Oss conventions:** agent-neutral core (LLM only drafts/normalizes, never sources facts), TS/ESM/
   pnpm, MIT code / CC-BY content, no secrets/PII in logs, outcome-based metrics. ✔
 - **Corrections made during review:** (a) clarified that aggregate SEER/GLOBOCAN are *context-only*,
   not the directory's substance; (b) made the staleness fail-safe **withhold** (not just flag) for

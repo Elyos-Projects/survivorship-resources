@@ -16,7 +16,7 @@
   "acceptanceCriteria": [
     "Oncologist and patient-advocate sign-off is recorded in the reviewers ledger for 100% of M3 content before any explainer is published, with the sign-off version-scoped to the specific content version and citation set reviewed",
     "Advocate plain-language sign-off is recorded separately, confirming the content is clear, appropriately toned, and suitable for the survivor audience",
-    "Any 'do not publish' by the expert blocks publication of that content (veto); disagreements are logged and escalated to Elyos governance or a second credentialed reviewer — not overridden by the maintainer",
+    "Any 'do not publish' by the expert blocks publication of that content (veto); disagreements are logged and escalated to Hee-Lee Oss governance or a second credentialed reviewer — not overridden by the maintainer",
     "Reviewer COI recusals are applied: any reviewer with an employment, funding, or governance relationship with a listed organization recuses from that content",
     "Sign-off does not carry forward to edited versions — any edit to a signed-off explainer requires re-sign-off before that version publishes",
     "Reviewers' names appear in the ledger only for versions they approved and with consent; sign-off does not imply endorsement of content they did not review",
